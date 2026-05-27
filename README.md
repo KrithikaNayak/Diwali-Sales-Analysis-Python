@@ -1,4 +1,4 @@
-**Diwali Sales Data Analysis using Python**
+# Diwali Sales Data Analysis using Python 
 **Project Overview**
   This project focuses on analyzing Diwali sales data using Python to understand customer purchasing behavior and uncover meaningful business insights.The analysis was performed using **Exploratory Data Analysis (EDA)** techniques with the help of Python libraries such as **Pandas**, **Matplotlib**, and **Seaborn**.
   The goal of this project is to identify key customer segments, top-performing states, occupations, and product categories to help businesses improve customer experience and sales strategies.
